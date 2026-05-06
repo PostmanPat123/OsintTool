@@ -3,7 +3,7 @@ colorama==0.4.4
 Flask==2.0.2
 httpx==0.15.5
 python-dotenv==0.19.2
-requests==2.25.1
+requests==2.33.0
 requests_futures==1.0.0
 termcolor==1.1.0
 torrequest==0.1.0
